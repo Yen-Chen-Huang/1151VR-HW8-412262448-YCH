@@ -621,6 +621,7 @@ GameObject:
   - component: {fileID: 758512980}
   - component: {fileID: 758512982}
   - component: {fileID: 758512983}
+  - component: {fileID: 758512984}
   m_Layer: 0
   m_Name: cat_0
   m_TagString: Player
@@ -780,13 +781,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 6
   jumpForce: 10
-  useGroundCheck: 0
-  groundCheck: {fileID: 0}
-  groundCheckRadius: 0.2
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 0
   walkAnimSpeedDivisor: 2
+  jumpVelocityThreshold: 0.05
   fallResetY: -8
   gameSceneName: GameScene
   clearSceneName: ClearScene
@@ -821,6 +817,28 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!95 &758512984
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758512977}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f136f8af22cf0b249a3c584e0044b23a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1104331061
 PrefabInstance:
   m_ObjectHideFlags: 0
